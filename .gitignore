@@ -1,0 +1,27 @@
+# Keep the repository limited to project code and documentation.
+*
+!*/
+!*.py
+!*.bat
+!*.md
+!.gitignore
+
+# Local virtual environments, caches, databases, and company reporting data.
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+**/01_input/
+**/03_data/
+**/04_memory/
+**/07_outputs/
+**/08_logs/
+**/13_archive/
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.xlsb
+*.zip
+*.html
